@@ -91,10 +91,10 @@
           "name": "mfm_kt-iosx64-1.0.2-metadata.jar",
           "url": "mfm_kt-iosx64-1.0.2-metadata.jar",
           "size": 261,
-          "sha512": "b0df4bea5b2c9543f7778f077424d55192ea61a13838afde204852d10ac8b4a4a3f74ba6c50dde36eb4f0c3fc16fc263ee07a97bcc8ce8188c1d140c8aa84ae2",
-          "sha256": "8dce73ee3cd4b77e5003186141530344efcc5a5161acb5f6fc314de375732c91",
-          "sha1": "b250183cbdc1df9ec1f49d32464e5d715574a278",
-          "md5": "7810a82808f8babe6865e90da6687a46"
+          "sha512": "d2246f140d6e8fa02e03123feacb1b8f25c0bd48afd12e9e96e827b1145cfc57fd8c7499450ba774eabdd72b5970b2ba52fa9627d120f29e1821b10aff8a53bd",
+          "sha256": "06d0969cf3e0f794d7e134aa1b4096059bd3537969f5254523500f8224272e8f",
+          "sha1": "dd0193a7590cc65deb2f236c3aa0ee53b15f8807",
+          "md5": "d6774e6d33b3254b5a094f8bb8a3c65b"
         }
       ]
     }

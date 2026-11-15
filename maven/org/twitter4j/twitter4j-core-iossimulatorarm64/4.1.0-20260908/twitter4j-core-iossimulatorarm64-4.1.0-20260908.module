@@ -107,10 +107,10 @@
           "name": "twitter4j-core-iossimulatorarm64-4.1.0-20260908-metadata.jar",
           "url": "twitter4j-core-iossimulatorarm64-4.1.0-20260908-metadata.jar",
           "size": 12571,
-          "sha512": "c3226f728956feeec4f6542a93fc3dfb4052ab63680747dab0642006da516e7c3a97d7204c5fb115d11cb91567adfcbf91e260c8f8daaef3c247f64487ae9988",
-          "sha256": "906c655c320177827a43d157033022db756c35d436b4cbed51f3d1d8dac7c162",
-          "sha1": "961e7e9f9d3d2b4c3a11ce0852628663c787e38c",
-          "md5": "c6029ebd3ac83f1a7b54ff94de299b0b"
+          "sha512": "bb8bc9f66dbcff100494b40d082a421746e69f364c1deee91b22dc16741cc4f5bea600405322c3fbf0ede39eeeae7cc2b70855596419f009a228d212f5781b5f",
+          "sha256": "3c86ae7496ca720d1f70c1cb01bcc1210267fdf43e25694d0511affd6ca901be",
+          "sha1": "6f620ddb969f6740fec01e76168322a89176e2d3",
+          "md5": "23435276edacc882b8c377e7cecd5c50"
         }
       ]
     }
