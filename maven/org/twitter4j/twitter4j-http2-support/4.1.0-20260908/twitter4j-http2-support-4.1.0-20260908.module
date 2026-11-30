@@ -39,10 +39,10 @@
           "name": "twitter4j-http2-support-4.1.0-20260908.jar",
           "url": "twitter4j-http2-support-4.1.0-20260908.jar",
           "size": 15581,
-          "sha512": "497e61f09fdd4961ba240e651fc55cae93bf28bbb05ec345b324ac80d65d54f93096a4f80c43f7f9d7ebb28e4520a43506631802a9cb651479f6b02d0cf155bf",
-          "sha256": "977d6015847ffc41c235b8b0272b497a79f2c34872fced938fc5195b39745ee8",
-          "sha1": "a46e76b0f22b23907da5ef9ab3e5ab1d041cba29",
-          "md5": "3d779c3ea24bb1aa9ac835acaa0b7eb1"
+          "sha512": "e32635041925a68d86ae1ab728829c89ba7e22482a4246bd6637fb9dced5f5bbaab2284542cc5c0c752832c7f25b80eb55eaa43be6c5f7f57b5ecc2207f0b58b",
+          "sha256": "79c062a2df98da276695f1c78ab581123fa4e101c55aa245d35d6b2035b858f7",
+          "sha1": "f5c67474030ac9ac35b631cab9872294923aa5c2",
+          "md5": "a95542098932e8df7e020e222fb19998"
         }
       ]
     },
@@ -85,10 +85,10 @@
           "name": "twitter4j-http2-support-4.1.0-20260908.jar",
           "url": "twitter4j-http2-support-4.1.0-20260908.jar",
           "size": 15581,
-          "sha512": "497e61f09fdd4961ba240e651fc55cae93bf28bbb05ec345b324ac80d65d54f93096a4f80c43f7f9d7ebb28e4520a43506631802a9cb651479f6b02d0cf155bf",
-          "sha256": "977d6015847ffc41c235b8b0272b497a79f2c34872fced938fc5195b39745ee8",
-          "sha1": "a46e76b0f22b23907da5ef9ab3e5ab1d041cba29",
-          "md5": "3d779c3ea24bb1aa9ac835acaa0b7eb1"
+          "sha512": "e32635041925a68d86ae1ab728829c89ba7e22482a4246bd6637fb9dced5f5bbaab2284542cc5c0c752832c7f25b80eb55eaa43be6c5f7f57b5ecc2207f0b58b",
+          "sha256": "79c062a2df98da276695f1c78ab581123fa4e101c55aa245d35d6b2035b858f7",
+          "sha1": "f5c67474030ac9ac35b631cab9872294923aa5c2",
+          "md5": "a95542098932e8df7e020e222fb19998"
         }
       ]
     },
@@ -105,10 +105,10 @@
           "name": "twitter4j-http2-support-4.1.0-20260908-sources.jar",
           "url": "twitter4j-http2-support-4.1.0-20260908-sources.jar",
           "size": 9758,
-          "sha512": "7c3ee88772452b73177984c92b9f10622501435ace514930ab47b5943a39dbd4f29387f0568232c210d409c30d72ecc6ff672218136423953f7f87f9880b89da",
-          "sha256": "3f5bf61478f0d2d7565c70ecbac35e7d37a45f9dc4f5873e918f666b433c91ab",
-          "sha1": "f922883a847307c41c2c569aef590a5a6d7be6dc",
-          "md5": "9e792617740754f46d3d1b9c1dcb3b7d"
+          "sha512": "31cd2780f06389386b830deb2d7cbc7115172562bd4e277dc9494067863ea8a2224422dba3178490cfc1c3e90bfdc3e8e7b5702f254fac0ba56fc3abe3fb9bff",
+          "sha256": "900aed445014471d8e70ac4174ebeb0bbb6e6f1475b42a3942002648d219cf67",
+          "sha1": "348218d848c376913701fd39c74631796e1f3149",
+          "md5": "513f229bb5e128dd4e434b1866cc6836"
         }
       ]
     },
@@ -124,11 +124,11 @@
         {
           "name": "twitter4j-http2-support-4.1.0-20260908-javadoc.jar",
           "url": "twitter4j-http2-support-4.1.0-20260908-javadoc.jar",
-          "size": 325752,
-          "sha512": "6aa10227b8512fc4596957caf165cb7eb678cb84a01cb01830566f575bdf1b06d8d48f9902554bebbe75e1c4141046d6bd3ce67ab3df58c0084a853040ddbbc0",
-          "sha256": "e1ee8e1c8d5e145fd10c8c375577bf202ea00dd20524f7d33ad4c1737e6562ef",
-          "sha1": "85ead91f4542bc8e9c98734ba54a323a840d26a7",
-          "md5": "8f588462752303e7a4211f18e3457a14"
+          "size": 325753,
+          "sha512": "a0eb14e77580d4b5504f30f9e674cdfb05ac26d44ce7e933a6a687ffe8002009c14a9722b859207502ed57cd4175dcf1b2c111780af1ee856613a567382a1109",
+          "sha256": "05ec80e8ad5903553097087c799e1142455d8fdb288e8e4377aed38e8893ccec",
+          "sha1": "cb8a182b1316663aa7612903af31cd8b82317164",
+          "md5": "f8a30fd6d664368ca5fcc681d7aa76e7"
         }
       ]
     }

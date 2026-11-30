@@ -107,10 +107,10 @@
           "name": "twitter4j-core-iosarm64-4.1.0-20260908-metadata.jar",
           "url": "twitter4j-core-iosarm64-4.1.0-20260908-metadata.jar",
           "size": 12571,
-          "sha512": "bb8bc9f66dbcff100494b40d082a421746e69f364c1deee91b22dc16741cc4f5bea600405322c3fbf0ede39eeeae7cc2b70855596419f009a228d212f5781b5f",
-          "sha256": "3c86ae7496ca720d1f70c1cb01bcc1210267fdf43e25694d0511affd6ca901be",
-          "sha1": "6f620ddb969f6740fec01e76168322a89176e2d3",
-          "md5": "23435276edacc882b8c377e7cecd5c50"
+          "sha512": "bf1477f3fa5ceb05b49060371243c85ff746afce75617ffec633d6c0a8be70f845f2c06ff55f6cd9665f9d9c2f740b896958abf0fdb611b77877aaff30781bfe",
+          "sha256": "ec030da26f1234d2917ddc15f3b24f005d62c66432199476daded1f9f24578ff",
+          "sha1": "d0747a590a5644c26219080d5c32a84d91ef9e15",
+          "md5": "01fdb12bf535db3f8501038c68fba84c"
         }
       ]
     }

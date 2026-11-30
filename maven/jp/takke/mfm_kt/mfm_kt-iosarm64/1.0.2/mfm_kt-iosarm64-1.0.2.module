@@ -91,10 +91,10 @@
           "name": "mfm_kt-iosarm64-1.0.2-metadata.jar",
           "url": "mfm_kt-iosarm64-1.0.2-metadata.jar",
           "size": 261,
-          "sha512": "a6f7313c1387ab47e8781a02b34484bb7d792ee4c3ffb278eca59779ed15a9959c96ff080e45d49756f22f6e392b9c20d5162bf90f44e5fb61d655e57a50f85d",
-          "sha256": "908c65fd28a3ba9fb6a95cdc23b06c4811a1a39084308a4e4c31133771ce55ab",
-          "sha1": "9a979960bc608a0b9a14cdbf42b44fe711875a6a",
-          "md5": "ec6dca0ca825464babf54b0bb1a8c801"
+          "sha512": "c5a3c94daff69e655002e841fa336198801828d506c62609ae6e5215de961c8858b27a716278b9235c8bea17ee65386bc2709090d95feee94b78c0b66235123f",
+          "sha256": "fbf2a84f47ef1eeaa5f097eff6eebcfa714f404c65d5ab0af69c229eaf5c8c0b",
+          "sha1": "3755b2ecb6dc8d06d8b2c0d4749d204d8ad29b1b",
+          "md5": "9ed13c6acf127414ab2ca1d0061f8a77"
         }
       ]
     }
